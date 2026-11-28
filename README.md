@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Shovan05/dsa-leetcode/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shovan05/dsa-leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Shovan05/dsa-leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Shovan05/dsa-leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## String
 |  |
 | ------- |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Shovan05/dsa-leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Shovan05/dsa-leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0455-assign-cookies](https://github.com/Shovan05/dsa-leetcode/tree/master/0455-assign-cookies) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Shovan05/dsa-leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Shovan05/dsa-leetcode/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/Shovan05/dsa-leetcode/tree/master/0347-top-k-frequent-elements) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Shovan05/dsa-leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -138,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shovan05/dsa-leetcode/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/Shovan05/dsa-leetcode/tree/master/0455-assign-cookies) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Shovan05/dsa-leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
