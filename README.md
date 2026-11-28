@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Shovan05/dsa-leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Shovan05/dsa-leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Shovan05/dsa-leetcode/tree/master/0268-missing-number) |
+| [3360-stone-removal-game](https://github.com/Shovan05/dsa-leetcode/tree/master/3360-stone-removal-game) |
 ## Newton's Method
 |  |
 | ------- |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/Shovan05/dsa-leetcode/tree/master/0735-asteroid-collision) |
+| [3360-stone-removal-game](https://github.com/Shovan05/dsa-leetcode/tree/master/3360-stone-removal-game) |
 ## Quicksort
 |  |
 | ------- |
