@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Shovan05/dsa-leetcode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Shovan05/dsa-leetcode/tree/master/0290-word-pattern) |
 | [0424-longest-repeating-character-replacement](https://github.com/Shovan05/dsa-leetcode/tree/master/0424-longest-repeating-character-replacement) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shovan05/dsa-leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Shovan05/dsa-leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Trie
 |  |
