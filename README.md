@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Shovan05/dsa-leetcode/tree/master/0455-assign-cookies) |
 | [0503-next-greater-element-ii](https://github.com/Shovan05/dsa-leetcode/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/Shovan05/dsa-leetcode/tree/master/0735-asteroid-collision) |
+| [0860-lemonade-change](https://github.com/Shovan05/dsa-leetcode/tree/master/0860-lemonade-change) |
 | [0904-fruit-into-baskets](https://github.com/Shovan05/dsa-leetcode/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shovan05/dsa-leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Shovan05/dsa-leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shovan05/dsa-leetcode/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/Shovan05/dsa-leetcode/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/Shovan05/dsa-leetcode/tree/master/0860-lemonade-change) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Shovan05/dsa-leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Dynamic Programming
 |  |
