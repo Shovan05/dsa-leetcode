@@ -1,15 +1,9 @@
 class Solution:
     def canJump(self, nums: list[int]) -> bool:
-        if ((len(nums)==1) and (nums[0]==0)):
-            return True
-        goal = len(nums)-1
-        for i in range(len(nums)-2,-1,-1):
-            if (i+nums[i]>=goal):
-                goal=i
-            
-        if (nums[0]!=0):
-            return goal==0
-        
-        else:
-            return False
+        max_index=0
+        for i in range (0,len(nums)):
+            if i >max_index:
+                return False
+            max_index=max(max_index,i+nums[i])
+        return True
         
