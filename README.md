@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Shovan05/dsa-leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Shovan05/dsa-leetcode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Shovan05/dsa-leetcode/tree/master/0051-n-queens) |
+| [0055-jump-game](https://github.com/Shovan05/dsa-leetcode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/Shovan05/dsa-leetcode/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Shovan05/dsa-leetcode/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shovan05/dsa-leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Shovan05/dsa-leetcode/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/Shovan05/dsa-leetcode/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/Shovan05/dsa-leetcode/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/Shovan05/dsa-leetcode/tree/master/0860-lemonade-change) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Shovan05/dsa-leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Shovan05/dsa-leetcode/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Shovan05/dsa-leetcode/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/Shovan05/dsa-leetcode/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shovan05/dsa-leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/Shovan05/dsa-leetcode/tree/master/0131-palindrome-partitioning) |
 ## Stack
