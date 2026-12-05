@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/Shovan05/dsa-leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shovan05/dsa-leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Shovan05/dsa-leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Shovan05/dsa-leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Trie
 |  |
 | ------- |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Shovan05/dsa-leetcode/tree/master/0155-min-stack) |
 | [0503-next-greater-element-ii](https://github.com/Shovan05/dsa-leetcode/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/Shovan05/dsa-leetcode/tree/master/0735-asteroid-collision) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Shovan05/dsa-leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -260,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0735-asteroid-collision](https://github.com/Shovan05/dsa-leetcode/tree/master/0735-asteroid-collision) |
 | [3360-stone-removal-game](https://github.com/Shovan05/dsa-leetcode/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Shovan05/dsa-leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Quicksort
 |  |
 | ------- |
