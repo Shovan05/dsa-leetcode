@@ -4,14 +4,24 @@
 #         self.val = val
 #         self.left = left
 #         self.right = right
-class Solution:
-    def maxDepth(self, root: TreeNode | None) -> int:
-        return self.solve(root)
+from collections import deque
 
-    def solve(self,node):
-        if node==None:
+class Solution:
+    def maxDepth(self, root: Optional[TreeNode]) -> int:
+        if not root:
             return 0
-        leftHeight=self.solve(node.left)
-        rightHeight=self.solve(node.right)
-        return 1 + max(leftHeight,rightHeight)
+            
+        queue = deque([root])
+        depth = 0
+        
+        while queue:
+            depth += 1
+            for i in range(len(queue)):
+                node = queue.popleft()
+                if node.left:
+                    queue.append(node.left)
+                if node.right:
+                    queue.append(node.right)
+                    
+        return depth
         
